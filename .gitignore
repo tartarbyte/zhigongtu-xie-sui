@@ -1,0 +1,24 @@
+# raw / reproducible-heavy / local
+data/npm/dl/
+data/npm/sheets/
+data/npm/pano_*.jpg
+checks/
+logs/
+__pycache__/
+.venv/
+*.pyc
+*.zip
+*.db
+*.sqlite
+*.pdf
+.netlify/
+.DS_Store
+
+# generated site (rebuilt by build_site.py / CI)
+site/
+
+# big intermediate block crops not needed for site
+/data/npm/blocks/
+
+# big intermediate block crops not needed for site
+data/npm/blocks/
