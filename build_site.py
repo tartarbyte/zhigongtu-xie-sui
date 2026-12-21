@@ -64,6 +64,8 @@ def build():
             'en_t': r.get('title_en',''),
             'en': r.get('text_en',''),
             'en_src': r.get('en_source',''),
+            'st_zh': r.get('stato_zh',''),
+            'st_en': r.get('stato_en',''),
             'img': f"img/{dst_name}",
             'sec': section_for(r['global_n']),
         })
@@ -71,8 +73,12 @@ def build():
 
     total=len(slim)
     en_n=sum(1 for r in slim if r['en'])
+    en_ver=sum(1 for r in slim if r.get('st_en')=='verificato')
+    en_chk=sum(1 for r in slim if r.get('st_en') in ('da_controllare','estratto'))
+    en_miss=sum(1 for r in slim if r.get('st_en')=='mancante')
+    zh_miss=sum(1 for r in slim if r.get('st_zh')=='mancante')
     title = "Huang Qing zhigong tu 皇清職貢圖 — Xie Sui scrolls (reading site)"
-    desc = f"Qing Imperial Illustrations of Tributary Peoples (Xie Sui edition, NPM). {total} entries: image + Chinese text; English titles for all, English body for {en_n} entries (Brill 2022 OA, partial extraction)."
+    desc = f"Qing Imperial Illustrations of Tributary Peoples (Xie Sui edition, NPM). {total} entries: image + Chinese 圖說; English titles for all, English bodies present for {en_n}/{total} (Brill 2022 OA; {en_ver} verified, {en_chk} to review, {en_miss} missing)."
     page = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -138,6 +144,10 @@ main{{margin-top:18px;display:flex;flex-direction:column;gap:18px}}
 .zh{{font:17px/1.85 var(--serif);white-space:pre-wrap;word-break:break-word}}
 .en{{font:14px/1.7 var(--sans);white-space:pre-wrap}}
 .missing{{color:var(--muted);font-style:italic}}
+.badge{{display:inline-block;font:10px/1.6 var(--sans);padding:1px 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);vertical-align:middle;margin-left:6px}}
+.badge.warn{{border-color:#d7b55a;color:#8a6a00;background:#fbf6e6}}
+.badge.miss{{border-color:#d8a29a;color:#8a3a2f;background:#fbf0ee}}
+@media(prefers-color-scheme:dark){{.badge.warn{{background:#2a2412;color:#e6d08a;border-color:#6a5a22}}.badge.miss{{background:#2a1715;color:#e8b0a8;border-color:#6a3a35}}}}
 mark{{background:#f2e3a0;color:inherit;padding:0 1px}}@media(prefers-color-scheme:dark){{mark{{background:#5a4a10}}}}
 .navtop{{font-size:13px}} .navtop a{{color:var(--accent);text-decoration:none}} .navtop a:hover{{text-decoration:underline}}
 .more{{display:block;margin:22px auto;padding:10px 18px;border:1px solid var(--line);border-radius:4px;background:var(--paper)}}
@@ -152,7 +162,7 @@ footer p{{margin:0 0 8px}}
 <div class="wrap">
 <header id="top">
   <h1>皇清職貢圖 <span style="font-weight:400">Huang Qing zhigong tu</span></h1>
-  <p class="sub">Xie Sui (謝遂) scrolls, National Palace Museum Taipei (故畫000046–000049) — 301 entries. Image (PD / NPM) + Chinese 圖說 (NPM catalogue) + English translation (Hostetler &amp; Wu, Brill 2022, CC BY-NC-ND 4.0; partial automatic extraction). <small><a href="https://github.com/tartarbyte/zhigongtu-xie-sui">Source / data / provenance</a></small></p>
+  <p class="sub">Xie Sui (謝遂) scrolls, National Palace Museum Taipei (故畫000046–000049) — 301 entries. Image (PD / NPM) + Chinese 圖說 (NPM catalogue) + English translation (Hostetler &amp; Wu, Brill 2022, CC BY-NC-ND 4.0). <small><a href="https://github.com/tartarbyte/zhigongtu-xie-sui">Source / data / provenance</a></small></p>
 </header>
 <div class="bar">
   <label>Search <input id="q" type="search" placeholder="number, Chinese title, English title/text…" autocomplete="off" spellcheck="false"></label>
@@ -163,7 +173,7 @@ footer p{{margin:0 0 8px}}
 <button id="more" class="more" type="button" hidden>Show more</button>
 <footer>
   <p><strong>Credits / licence.</strong> Paintings: Qing court (Qianlong era), public domain; digital images © National Palace Museum, Taipei, used under NPM open-data terms (CC BY 4.0 / 700px set as distributed). Chinese text: NPM catalogue 《圖說》 excerpts. English translation: Laura Hostetler &amp; Wu Xuemei (eds.), <em>Qing Imperial Illustrations of Tributary Peoples (Huang Qing zhigong tu)</em>, Brill 2022, <a href="https://doi.org/10.1163/9789004503656">doi:10.1163/9789004503656</a> — <strong>CC BY-NC-ND 4.0</strong> (non-commercial, no derivatives, attribution). Dataset/code in this repo: see <a href="https://github.com/tartarbyte/zhigongtu-xie-sui">LICENSE &amp; DATA-LICENSE.md</a>.</p>
-  <p><strong>Note.</strong> This is a working reading corpus. Entry boundaries and image crops were aligned automatically from the scroll panoramas (some seams/outliers flagged for visual check). English bodies are auto-extracted from the Brill OA djvu and are incomplete/noisy for {total-en_n} entries; titles are present for all. <span class="navtop"><a href="#top">↑ top</a></span></p>
+  <p><strong>Note.</strong> This is a working reading corpus. Entry boundaries and image crops were aligned automatically from the scroll panoramas (some seams/outliers flagged for visual check). Texts are placed by deterministic anchor segmentation (no text generation): ZH from NPM 《圖說》; EN from Brill OA djvu. Current status — EN bodies present {en_n}/{total} (verificato {en_ver}, da controllare/estratto {en_chk}, mancante {en_miss}); ZH bodies {total-zh_miss}/{total} (7 title-only in source). Per-entry status and provenance are in <code>data/npm/corpus.jsonl</code> / <code>en_parse_report.json</code>. <span class="navtop"><a href="#top">↑ top</a></span></p>
 </footer>
 </div>
 <script>
@@ -183,7 +193,9 @@ function render(){{
   const show=STATE.filtered.slice(0,STATE.limit);
   for(const r of show){{
     const card=document.createElement('article'); card.className='card'; card.id='e'+r.n;
-    const en = r.en ? `<div class="en">${{esc(r.en)}}</div>` : `<div class="en missing">English text not extracted for this entry (see report). Title from Brill 2022 TOC when available.</div>`;
+    const enBadge = (!r.st_en || r.st_en==='verificato') ? '' : `<span class="badge ${{r.st_en==='mancante'?'miss':'warn'}}">${{esc(r.st_en)}}</span>`;
+    const zhBadge = (!r.st_zh || r.st_zh==='verificato') ? '' : `<span class="badge ${{r.st_zh==='mancante'?'miss':'warn'}}">${{esc(r.st_zh)}}</span>`;
+    const en = r.en ? `<div class="en">${{esc(r.en)}}</div>` : `<div class="en missing">English body not recovered from source for this entry (see report). Title from Brill 2022 TOC/extraction when available.</div>`;
     const qh = q.length>=2 ? q : '';
     card.innerHTML = `
       <figure>
@@ -192,10 +204,10 @@ function render(){{
       <div>
         <div class="sec-label">${{esc(r.sec)}}</div>
         <div class="meta">#${{r.n}} · scroll ${{esc(r.sc)}} · ${{r.sn}}/…</div>
-        <h2 class="zh-t">${{hi(r.zh_t,qh)}}</h2>
-        <p class="en-t">${{hi(r.en_t,qh)}}</p>
+        <h2 class="zh-t">${{hi(r.zh_t,qh)}}${{zhBadge}}</h2>
+        <p class="en-t">${{hi(r.en_t,qh)}}${{enBadge}}</p>
         <div class="cols">
-          <div class="block"><h3>Chinese 圖說</h3><div class="zh">${{qh?hi(r.zh,qh):esc(r.zh) || '<span class="missing">(no text)</span>'}}</div></div>
+          <div class="block"><h3>Chinese 圖說</h3><div class="zh">${{qh?hi(r.zh,qh):esc(r.zh) || '<span class="missing">(no text in source)</span>'}}</div></div>
           <div class="block"><h3>English (Brill 2022)</h3>${{en}}</div>
         </div>
       </div>`;
