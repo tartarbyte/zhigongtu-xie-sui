@@ -1,6 +1,6 @@
 # Zhigongtu (Xie Sui scrolls) — reading corpus & site
 
-Static reading site for the Qing-era *Huang Qing zhigong tu* (皇清職貢圖, “Illustrations of Tributary Peoples”), **Xie Sui 謝遂 edition** held by the National Palace Museum, Taipei (scrolls 故畫000046–000049 / 1616–1619). 301 entries (70/61/92/78): figure image + Chinese 圖說 caption + English translation (where extracted).
+Static reading site for the Qing-era *Huang Qing zhigong tu* (皇清職貢圖, “Illustrations of Tributary Peoples”), **Xie Sui 謝遂 edition** held by the National Palace Museum, Taipei (scrolls 中畫000046–000049 / 1616–1619). 301 entries (70/61/92/78): figure image + Chinese 圖說 caption + English translation (where extracted).
 
 Live site: https://tartarbyte.github.io/zhigongtu-xie-sui/
 

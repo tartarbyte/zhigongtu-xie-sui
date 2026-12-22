@@ -34,6 +34,29 @@ def section_for(n):
         if a <= n <= b: return name
     return ''
 
+def zh_char_flags(text):
+    # Return notes for rare CJK chars / literal box in ZH text (no text modification).
+    if not text:
+        return []
+    flags = []
+    if '\u25a1' in text or '□' in text:
+        flags.append('contains □ (source character)')
+    rare = []
+    for ch in text:
+        cp = ord(ch)
+        if (0x3400 <= cp <= 0x4DBF) or (0x20000 <= cp <= 0x2FA1F) or (0x2FA20 <= cp <= 0x2CEAF) or (0x2EBF0 <= cp <= 0x2EE5F) or (0x30000 <= cp <= 0x323AF):
+            rare.append(ch)
+    if rare:
+        uniq = []
+        seen = set()
+        for c in rare:
+            if c not in seen:
+                seen.add(c)
+                uniq.append(c)
+        flags.append('rare CJK chars: ' + ''.join(uniq[:12]) + ('…' if len(uniq) > 12 else '') + ' (may render as tofu without CJK-Ext font)')
+    return flags
+
+
 def load():
     rows=[]
     for line in (NPM/'corpus.jsonl').read_text(encoding='utf-8').splitlines():
@@ -55,6 +78,7 @@ def build():
         src = BASE / r['image']
         dst_name = f"{r['global_n']:03d}.jpg"
         shutil.copy2(src, OUT/'img'/dst_name)
+        zh_flags = zh_char_flags((r.get('title_zh','') or '') + '\n' + (r.get('text_zh','') or ''))
         slim.append({
             'n': r['global_n'],
             'sc': r.get('scroll'),
@@ -66,6 +90,7 @@ def build():
             'en_src': r.get('en_source',''),
             'st_zh': r.get('stato_zh',''),
             'st_en': r.get('stato_en',''),
+            'zh_flags': zh_flags,
             'img': f"img/{dst_name}",
             'sec': section_for(r['global_n']),
         })
@@ -113,7 +138,7 @@ def build():
 }, ensure_ascii=False)}</script>
 <style>
 :root{{--bg:#fbfaf7;--ink:#1a1917;--muted:#6a665d;--line:#ddd8cc;--accent:#7a2e1f;--soft:#f2efe8;--paper:#fff;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Source Han Serif SC","Noto Serif CJK SC","Songti SC",Georgia,serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Source Han Serif SC","Noto Serif CJK SC","Noto Serif CJK TC","Songti SC","SimSun-ExtB","HanaMinA","HanaMinB","BabelStone Han",Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#141311;--ink:#e8e4da;--muted:#a09a8d;--line:#36342f;--accent:#e0a090;--soft:#1d1c19;--paper:#191816}}}}
 *{{box-sizing:border-box}}html{{-webkit-text-size-adjust:100%}}
@@ -144,6 +169,7 @@ main{{margin-top:18px;display:flex;flex-direction:column;gap:18px}}
 .zh{{font:17px/1.85 var(--serif);white-space:pre-wrap;word-break:break-word}}
 .en{{font:14px/1.7 var(--sans);white-space:pre-wrap}}
 .missing{{color:var(--muted);font-style:italic}}
+.note{{margin-top:8px;font:12px/1.5 var(--sans);color:var(--muted);border-left:2px solid var(--line);padding-left:8px}}
 .badge{{display:inline-block;font:10px/1.6 var(--sans);padding:1px 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);vertical-align:middle;margin-left:6px}}
 .badge.warn{{border-color:#d7b55a;color:#8a6a00;background:#fbf6e6}}
 .badge.miss{{border-color:#d8a29a;color:#8a3a2f;background:#fbf0ee}}
@@ -162,7 +188,7 @@ footer p{{margin:0 0 8px}}
 <div class="wrap">
 <header id="top">
   <h1>皇清職貢圖 <span style="font-weight:400">Huang Qing zhigong tu</span></h1>
-  <p class="sub">Xie Sui (謝遂) scrolls, National Palace Museum Taipei (故畫000046–000049) — 301 entries. Image (PD / NPM) + Chinese 圖說 (NPM catalogue) + English translation (Hostetler &amp; Wu, Brill 2022, CC BY-NC-ND 4.0). <small><a href="https://github.com/tartarbyte/zhigongtu-xie-sui">Source / data / provenance</a></small></p>
+  <p class="sub">Xie Sui (謝遂) scrolls, National Palace Museum Taipei (中畫000046–000049) — 301 entries. Image (PD / NPM) + Chinese 圖說 (NPM catalogue) + English translation (Hostetler &amp; Wu, Brill 2022, CC BY-NC-ND 4.0). <small><a href="https://github.com/tartarbyte/zhigongtu-xie-sui">Source / data / provenance</a></small></p>
 </header>
 <div class="bar">
   <label>Search <input id="q" type="search" placeholder="number, Chinese title, English title/text…" autocomplete="off" spellcheck="false"></label>
@@ -173,7 +199,7 @@ footer p{{margin:0 0 8px}}
 <button id="more" class="more" type="button" hidden>Show more</button>
 <footer>
   <p><strong>Credits / licence.</strong> Paintings: Qing court (Qianlong era), public domain; digital images © National Palace Museum, Taipei, used under NPM open-data terms (CC BY 4.0 / 700px set as distributed). Chinese text: NPM catalogue 《圖說》 excerpts. English translation: Laura Hostetler &amp; Wu Xuemei (eds.), <em>Qing Imperial Illustrations of Tributary Peoples (Huang Qing zhigong tu)</em>, Brill 2022, <a href="https://doi.org/10.1163/9789004503656">doi:10.1163/9789004503656</a> — <strong>CC BY-NC-ND 4.0</strong> (non-commercial, no derivatives, attribution). Dataset/code in this repo: see <a href="https://github.com/tartarbyte/zhigongtu-xie-sui">LICENSE &amp; DATA-LICENSE.md</a>.</p>
-  <p><strong>Note.</strong> This is a working reading corpus. Entry boundaries and image crops were aligned automatically from the scroll panoramas (some seams/outliers flagged for visual check). Texts are placed by deterministic anchor segmentation (no text generation): ZH from NPM 《圖說》; EN from Brill OA djvu. Current status — EN bodies present {en_n}/{total} (verificato {en_ver}, da controllare/estratto {en_chk}, mancante {en_miss}); ZH bodies {total-zh_miss}/{total} (7 title-only in source). Per-entry status and provenance are in <code>data/npm/corpus.jsonl</code> / <code>en_parse_report.json</code>. <span class="navtop"><a href="#top">↑ top</a></span></p>
+  <p><strong>Note.</strong> This is a working reading corpus. Entry boundaries and image crops were aligned automatically from the scroll panoramas (some seams/outliers flagged for visual check). Texts are placed by deterministic anchor segmentation (no text generation): ZH from NPM 《圖說》; EN from Brill OA djvu. Current status — EN bodies present {en_n}/{total} (verificato {en_ver}, da controllare/estratto {en_chk}, mancante {en_miss}); ZH bodies {total-zh_miss}/{total} (7 title-only in source). Rare CJK/Extension-B characters may render as tofu without a supporting font; literal □ characters are kept as in source and flagged per entry. Per-entry status and provenance are in <code>data/npm/corpus.jsonl</code> / <code>en_parse_report.json</code>. <span class="navtop"><a href="#top">↑ top</a></span></p>
 </footer>
 </div>
 <script>
@@ -195,6 +221,7 @@ function render(){{
     const card=document.createElement('article'); card.className='card'; card.id='e'+r.n;
     const enBadge = (!r.st_en || r.st_en==='verificato') ? '' : `<span class="badge ${{r.st_en==='mancante'?'miss':'warn'}}">${{esc(r.st_en)}}</span>`;
     const zhBadge = (!r.st_zh || r.st_zh==='verificato') ? '' : `<span class="badge ${{r.st_zh==='mancante'?'miss':'warn'}}">${{esc(r.st_zh)}}</span>`;
+    const zhFlags = (r.zh_flags && r.zh_flags.length) ? `<div class="note">${{r.zh_flags.map(esc).join(' · ')}}</div>` : '';
     const en = r.en ? `<div class="en">${{esc(r.en)}}</div>` : `<div class="en missing">English body not recovered from source for this entry (see report). Title from Brill 2022 TOC/extraction when available.</div>`;
     const qh = q.length>=2 ? q : '';
     card.innerHTML = `
@@ -207,7 +234,7 @@ function render(){{
         <h2 class="zh-t">${{hi(r.zh_t,qh)}}${{zhBadge}}</h2>
         <p class="en-t">${{hi(r.en_t,qh)}}${{enBadge}}</p>
         <div class="cols">
-          <div class="block"><h3>Chinese 圖說</h3><div class="zh">${{qh?hi(r.zh,qh):esc(r.zh) || '<span class="missing">(no text in source)</span>'}}</div></div>
+          <div class="block"><h3>Chinese 圖說</h3><div class="zh">${{qh?hi(r.zh,qh):esc(r.zh) || '<span class="missing">(no text in source)</span>'}}</div>${{zhFlags}}</div>
           <div class="block"><h3>English (Brill 2022)</h3>${{en}}</div>
         </div>
       </div>`;

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "sources": {
     "zh": {
       "id": "npm-catalogo-tushuo",
@@ -22,3491 +22,2377 @@
     "en_titles_present": 301,
     "en_bodies_nonempty": 138,
     "en_status": {
-      "estratto": 78,
-      "verificato": 43,
-      "da_controllare": 17,
+      "estratto": 47,
+      "verificato": 24,
+      "da_controllare": 67,
       "mancante": 163
     },
     "zh_status": {
       "verificato": 294,
       "mancante": 7
-    },
-    "changed_entries": 44
+    }
   },
   "flagged_en": [
     {
       "n": 1,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1725,
-      "new_en_len": 1725,
       "title_en": "Officials of the Country of Korea"
     },
     {
       "n": 3,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1393,
-      "new_en_len": 1393,
       "title_en": "Officials of the Country of Ryukyu"
+    },
+    {
+      "n": 4,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "garbled_tail:short_tokens"
+      ],
+      "title_en": "People of the Country of Ryukyu"
     },
     {
       "n": 5,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1827,
-      "new_en_len": 1827,
       "title_en": "Officials of the Country of Annam (Vietnam)?"
     },
     {
       "n": 6,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1364,
-      "new_en_len": 1364,
       "title_en": "People of the Country of Annam (Vietnam)"
+    },
+    {
+      "n": 7,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "garbled_tail:short_tokens"
+      ],
+      "title_en": "Laji of the Country of Annam (Vietnam)"
     },
     {
       "n": 8,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2026,
-      "new_en_len": 2026,
       "title_en": "Officials of the Country of Siam (Xianluo)&quot;!"
     },
     {
       "n": 9,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 14319,
-      "new_en_len": 14319,
       "title_en": "People of the Country of Siam (Xianluo)"
     },
     {
       "n": 10,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "People of the Country of Sulu (the Sulu Archipelago)"
     },
     {
       "n": 11,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1585,
-      "new_en_len": 1585,
       "title_en": "Officials of the Country of Nanzhang (Laos)"
     },
     {
       "n": 13,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2534,
-      "new_en_len": 2534,
       "title_en": "People of the Country of Miandian (Myanmar)"
     },
     {
       "n": 14,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 3209,
-      "new_en_len": 3209,
       "title_en": "People of Atlantic Countries"
     },
     {
       "n": 15,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1527,
-      "new_en_len": 1527,
       "title_en": "People of the Province of Helvetia (Switzerland)"
     },
     {
       "n": 16,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1356,
-      "new_en_len": 1356,
       "title_en": "People of the Country of Hungary"
     },
     {
       "n": 18,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2765,
-      "new_en_len": 2765,
       "title_en": "Black Demon Slaves of the Atlantic Countries2+"
     },
     {
       "n": 19,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2086,
-      "new_en_len": 2086,
       "title_en": "Monks and Nuns of the Atlantic Countries"
     },
     {
       "n": 20,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "low_alpha_ratio:0.72",
+        "hyphen_breaks_remaining",
+        "garbled_tail:0.50alpha"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1221,
-      "new_en_len": 1221,
       "title_en": "People of the Country of Goa*!"
     },
     {
       "n": 21,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1309,
-      "new_en_len": 1309,
       "title_en": "People of the Country of England"
     },
     {
       "n": 22,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1812,
-      "new_en_len": 1812,
       "title_en": "People of the Country of Portugal (Falanxi)"
     },
     {
       "n": 23,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1215,
-      "new_en_len": 1215,
       "title_en": "People of the Country of Sweden"
     },
     {
       "n": 24,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2252,
-      "new_en_len": 2252,
       "title_en": "People of the Country of Japan"
     },
     {
       "n": 25,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1669,
-      "new_en_len": 1669,
       "title_en": "People of the Country of Machen (Malaysia)"
     },
     {
       "n": 26,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1415,
-      "new_en_len": 1415,
       "title_en": "People of the Country of Brunei (Wenlai)"
     },
     {
       "n": 27,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1851,
-      "new_en_len": 1851,
       "title_en": "People of the Country of Johor (Roufu)"
     },
     {
       "n": 28,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1467,
-      "new_en_len": 1467,
       "title_en": "People of the Country of Holland"
     },
     {
       "n": 33,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "People of the Country of Luzon (the Philippines)"
     },
     {
       "n": 34,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1005,
-      "new_en_len": 1005,
       "title_en": "People of the Country of Java"
     },
     {
       "n": 37,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1454,
-      "new_en_len": 1454,
       "title_en": "People of the Country of Armenia (Yaliwan)&gt;!"
     },
     {
       "n": 39,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1510,
-      "new_en_len": 1510,
       "title_en": "Bulukeba Fanren under the Jurisdiction of Tibet®*"
     },
     {
       "n": 41,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "low_alpha_ratio:0.68",
+        "hyphen_breaks_remaining",
+        "garbled_tail:0.51alpha"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1770,
-      "new_en_len": 1770,
       "title_en": "Fanren of Baliekamu and Other Places in Tibet"
     },
     {
       "n": 42,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1030,
-      "new_en_len": 1030,
       "title_en": "Miniyake Fanren of Tibet"
     },
     {
       "n": 43,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 314,
-      "new_en_len": 314,
       "title_en": "Lukabuzha Fanren®"
     },
     {
       "n": 44,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1520,
-      "new_en_len": 1520,
       "title_en": "Balebu Headman with Servant®"
     },
     {
       "n": 45,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1736,
-      "new_en_len": 1736,
       "title_en": "Taiji of Ili and Other Places®"
     },
     {
       "n": 46,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 819,
-      "new_en_len": 819,
       "title_en": "Zaisang of Ili and Other Places®"
     },
     {
       "n": 48,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1676,
-      "new_en_len": 1676,
       "title_en": "Hui People of Ta’erqi, Qagan Usu (Chahanwusu), and Other Places"
     },
     {
       "n": 49,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1121,
-      "new_en_len": 1121,
       "title_en": "Kazakh Headmen"
+    },
+    {
+      "n": 50,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix"
+      ],
+      "title_en": "Kazakh Common People®"
     },
     {
       "n": 51,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Kyrgyz (Bulute) Headmen"
+    },
+    {
+      "n": 52,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "watermark_or_brill_header"
+      ],
+      "title_en": "Kyrgyz (Bulute) Common People"
     },
     {
       "n": 53,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1794,
-      "new_en_len": 1794,
       "title_en": "Hui Leaders of Ush (Wushi), Kucha, Aksu, and Other Cities"
+    },
+    {
+      "n": 54,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix"
+      ],
+      "title_en": "Hui Common People of Ush (Wushi), Kucha, Aksu, and"
     },
     {
       "n": 55,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1562,
-      "new_en_len": 1562,
       "title_en": "Hui Leaders of Badakhshan (Badashan)’2"
+    },
+    {
+      "n": 56,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix"
+      ],
+      "title_en": "Hui Common People of Badashan"
     },
     {
       "n": 57,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 578,
-      "new_en_len": 578,
       "title_en": "Hui Leaders of Andijan"
+    },
+    {
+      "n": 58,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix"
+      ],
+      "title_en": "Hui Common People of Andijan (Anjiyan)"
     },
     {
       "n": 59,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1516,
-      "new_en_len": 1516,
       "title_en": "Hui Common People of Anxiting and Hami"
     },
     {
       "n": 60,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 808,
-      "new_en_len": 808,
       "title_en": "Hui Common People of Suzhou, Jintasi, Luguqing, and"
     },
     {
       "n": 61,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2218,
-      "new_en_len": 2218,
       "title_en": "Huiren of Aiwuhan"
     },
     {
       "n": 64,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 449,
-      "new_en_len": 449,
       "title_en": "Huiren under the Jurisdiction of Batyr of the Kisi juz (Qiqiyusu), or"
     },
     {
       "n": 66,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1328,
-      "new_en_len": 1328,
       "title_en": "Torghud Taiji, Zaisang, and Commoners"
     },
     {
       "n": 67,
-      "status_en": "estratto",
-      "status_zh": "mancante",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "near_duplicate_prefix"
       ],
-      "reasons_zh": [
-        "empty_body_title_only_in_source"
-      ],
-      "changed": false,
-      "old_en_len": 1341,
-      "new_en_len": 1341,
       "title_en": "Torghud Zaisang"
+    },
+    {
+      "n": 68,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "near_duplicate_prefix"
+      ],
+      "title_en": "Torghud Commoners"
     },
     {
       "n": 69,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 514,
-      "new_en_len": 514,
       "title_en": "Xianmaiyandi, Headman of Zhengqian"
     },
     {
       "n": 71,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Torghud Commoners"
     },
     {
       "n": 72,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 612,
-      "new_en_len": 612,
       "title_en": "Qileng"
     },
     {
       "n": 75,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Xian'ganghong, Headman of Jinghai 173 Second Scroll (#71-131) Northeastern Borderlands"
     },
     {
       "n": 76,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 911,
-      "new_en_len": 911,
       "title_en": "Qixing (Seven Surnames)"
     },
     {
       "n": 77,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "anomalous_length",
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 15287,
-      "new_en_len": 15287,
       "title_en": "Hezhe"
     },
     {
       "n": 78,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Kuye"
     },
     {
       "n": 80,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1646,
-      "new_en_len": 1646,
       "title_en": "Shufan of Dajieling and Other Communities (she) in"
     },
     {
       "n": 81,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1738,
-      "new_en_len": 1738,
       "title_en": "Shufan of Fangsuo and Other Communities in Fengshan County"
     },
     {
       "n": 83,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1107,
-      "new_en_len": 1107,
       "title_en": "Shufan of Xiaolong and Other Communities in Zhuluo County"
     },
     {
       "n": 85,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1023,
-      "new_en_len": 1023,
       "title_en": "Shufan of Xiluo and Other Communities in Zhanghua County"
     },
     {
       "n": 86,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 923,
-      "new_en_len": 923,
       "title_en": "Shufan of Dehua and Other Communities in Danshui"
     },
     {
       "n": 88,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1374,
-      "new_en_len": 1374,
       "title_en": "Guihua Shengfan of Shanzhumao and Other Communities in"
     },
     {
       "n": 89,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2415,
-      "new_en_len": 2415,
       "title_en": "Guihua Shengfan of Neishan, Ali, and Other Communities in"
     },
     {
       "n": 90,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Shufan of Xiaolong and Other Communities in Zhuluo County"
     },
     {
       "n": 91,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Shufan of Dadu and Other Communities in Zhanghua County"
     },
     {
       "n": 93,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "“Neishan Shengfan” translates as “Wild Fan of the Interior Mountains.’"
     },
     {
       "n": 94,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 6273,
-      "new_en_len": 6273,
       "title_en": "Rumaoyinxie (4i=E 8K MIL), to “eat fur and drink blood,” is a formulaic saying used here to"
     },
     {
       "n": 95,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1485,
-      "new_en_len": 1485,
       "title_en": "Yaoren of Anhua, Ningxiang, and Other Places"
     },
     {
-      "n": 97,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "n": 96,
+      "status_en": "da_controllare",
       "reasons_en": [
+        "garbled_tail:short_tokens"
+      ],
+      "title_en": "Jian’gan Yao of Ningyuan and Other Places"
+    },
+    {
+      "n": 97,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 17788,
-      "new_en_len": 17788,
       "title_en": "Dingban Yao of Daozhou, Yongming, and Other Places"
     },
     {
       "n": 98,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fengshan County"
     },
     {
       "n": 99,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 3151,
-      "new_en_len": 3151,
       "title_en": "Yaoren of Xinning County"
     },
     {
       "n": 100,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Zhuluo County"
     },
     {
       "n": 101,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 678,
-      "new_en_len": 678,
       "title_en": "Yaoren of Qujiang County"
     },
     {
       "n": 102,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 760,
-      "new_en_len": 760,
       "title_en": "Yaoren of Lechang County"
+    },
+    {
+      "n": 103,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "low_alpha_ratio:0.70",
+        "garbled_tail:short_tokens"
+      ],
+      "title_en": "Yaoren of Ruyuan County"
     },
     {
       "n": 104,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 830,
-      "new_en_len": 830,
       "title_en": "Yaoren of Dongan County"
     },
     {
       "n": 105,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 857,
-      "new_en_len": 857,
       "title_en": "Lianzhou Yaoren"
     },
     {
       "n": 106,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1408,
-      "new_en_len": 1408,
       "title_en": "Tongren of Lingshan County"
     },
     {
       "n": 107,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
-        "hyphen_breaks_remaining"
+        "hyphen_breaks_remaining",
+        "garbled_tail:short_tokens"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1846,
-      "new_en_len": 1846,
       "title_en": "Shanmin of Hepu County!©?"
     },
     {
       "n": 109,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 1586,
-      "new_en_len": 1586,
       "title_en": "Daliang Yao of Lingui County"
     },
     {
-      "n": 111,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "n": 110,
+      "status_en": "da_controllare",
       "reasons_en": [
+        "garbled_tail:short_tokens"
+      ],
+      "title_en": "Shu Yao of Yongning Department"
+    },
+    {
+      "n": 111,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 14461,
-      "new_en_len": 14461,
       "title_en": "Pingdi Yao of Xing’an County"
     },
     {
       "n": 112,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 7626,
-      "new_en_len": 7626,
       "title_en": "Luohan are Buddhist holy men who also sport no facial hair."
     },
     {
       "n": 113,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 7158,
-      "new_en_len": 7158,
       "title_en": "In Chinese the pronunciation for /ing of Lingren and for “other,” is the same, although"
     },
     {
       "n": 114,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Yaoren of Zengcheng County"
     },
     {
       "n": 115,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 1920,
-      "new_en_len": 1920,
       "title_en": "Pan Yao of Luocheng County"
     },
     {
       "n": 116,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 30503,
-      "new_en_len": 30503,
       "title_en": "Dingban Yao of Xiuren County"
     },
     {
       "n": 117,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Guoshan Yao of Qingyuan Prefecture"
     },
     {
       "n": 118,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 2055,
-      "new_en_len": 2055,
       "title_en": "Shanzi Yaoren of Luchuan County"
     },
     {
       "n": 119,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 3509,
-      "new_en_len": 3509,
       "title_en": "Tongren of Xing'an County"
     },
     {
       "n": 120,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "CONTENTS XI"
     },
     {
       "n": 121,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2880,
-      "new_en_len": 2880,
       "title_en": "Shatuo (7) ) refers to one group of Tujue. Their descendants ruled parts of China dur-"
     },
     {
       "n": 122,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 24591,
-      "new_en_len": 24591,
       "title_en": "“Nanbei Liangshan’” refers to two localities, Nanshan and Beishan, i.e., North and South"
     },
     {
       "n": 123,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Langren of CenxiCounty"
     },
     {
       "n": 124,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Langren of GuiCounty"
     },
     {
       "n": 125,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 4402,
-      "new_en_len": 4402,
       "title_en": "The Luo referred to here are known today as Yi people."
     },
     {
       "n": 126,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Yaren of Maping County"
     },
     {
       "n": 127,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Nongren under the Jurisdiction of Si'en Prefecture"
     },
     {
       "n": 128,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Minren of Xilin County"
     },
     {
       "n": 129,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 6193,
-      "new_en_len": 6193,
       "title_en": "The Siku quanshu edition reads “Shaluoben” (&gt; # ##) rather than “Shaileben.”"
     },
     {
       "n": 130,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Turen under the Jurisdiction of Taiping Prefecture"
     },
     {
       "n": 131,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Turen of Xilong Department"
     },
     {
       "n": 132,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Salazu Tumin Governed by Han Yulin, Local Battalion Commander of He Zhou, and Other Officials"
     },
     {
       "n": 133,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 25319,
-      "new_en_len": 25319,
       "title_en": "Qiongdu is now Xichang City, Sichuan."
     },
     {
       "n": 134,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Hezhou"
     },
     {
       "n": 135,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Commander of Hezhou"
     },
     {
       "n": 136,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Malian'chuan and Other Groups of Fanmin Governed by Hou Ruyuan, Local Company Commander of Minzhou"
     },
     {
       "n": 137,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 5906,
-      "new_en_len": 5906,
       "title_en": "Shangxie'ersu and Other Groups of Fanmin Governed by Lu Fengzhu, Local Commander of Zhuanglang"
     },
     {
       "n": 138,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 2192,
-      "new_en_len": 2192,
       "title_en": "Maotalazu Tumin Governed by Lu Wance, Local Assistant of Zhuanglang"
     },
     {
       "n": 139,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 1276,
-      "new_en_len": 1276,
       "title_en": "Huazangshangzha’erdi and Other Groups of Fanmin Governed by Wang Guoxiang, Local Battalion Commander of Zhuanglang, and Other Officials"
     },
     {
       "n": 140,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 884,
-      "new_en_len": 884,
       "title_en": "Xituoba and Other Groups of Fanmin Governed by Fu Shun, Local Battalion Commander of Wuwei"
     },
     {
       "n": 141,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
-        "kept_previous_needs_review"
+        "kept_previous_needs_review",
+        "page_number_prefix"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 2834,
-      "new_en_len": 2834,
       "title_en": "Aluo and Other Groups of Fanmin Governed by Guan Buta, Local Battalion Commander of Gulang County"
     },
     {
       "n": 142,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 4686,
-      "new_en_len": 4686,
       "title_en": "Yuandan and Other Groups of Fanmin Governed by Dimu Qieling, Local Battalion Commander of Yongchang County"
     },
     {
       "n": 143,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 3627,
-      "new_en_len": 3627,
       "title_en": "Donggou and Other Groups of Fanmin Governed by Qi Xianbang, Local Commander of Xining County"
     },
     {
       "n": 144,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Chantou Min of Xining County"
     },
     {
       "n": 145,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Duoba Fanmin of Xining County"
     },
     {
       "n": 146,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 14517,
-      "new_en_len": 14517,
       "title_en": "Tumin Governed by Wang Yukun, Local Assistant Commander of Xining County"
     },
     {
       "n": 147,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Donggou and Other Groups of Tumin Governed by the Local Vice Commander of Lianbai County, Li Guodong"
     },
     {
       "n": 148,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 11913,
-      "new_en_len": 11913,
       "title_en": "Daziwan Fanmin and Other Groups Governed by Qi Zaiji, Local Vice Commander of Nianbai County"
     },
     {
       "n": 149,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Nanbei Liangshan Fanmin of Nianbai County"
     },
     {
       "n": 150,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin Governed by the Subprefectural Magistrate of Baiyangrong"
     },
     {
       "n": 151,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Xingma Fanmin and Other Groups Governed by Nahuabuzang, the Local Battalion Commander of Datong Commandery"
     },
     {
       "n": 152,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 1611,
-      "new_en_len": 1611,
       "title_en": "Guidesuo Fanmin"
     },
     {
       "n": 153,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 2415,
-      "new_en_len": 2415,
       "title_en": "Heifan Governed by the Fan Leader of Suzhou, Wen Bu"
     },
     {
       "n": 154,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Huangfan Governed by the Fan Leader of Gaotai County, Zha Shidun"
     },
     {
       "n": 155,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Maotalazu Tumin Governed by Lu Wance, Local Assistant"
     },
     {
       "n": 156,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Zhuanglang"
     },
     {
       "n": 157,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Huazangshangzha'erdi and Other Groups of Fanmin Governed by Wang Guoxiang, Local Battalion Commander of Zhuanglang, and Other Officials"
     },
     {
-      "n": 159,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "n": 158,
+      "status_en": "da_controllare",
       "reasons_en": [
+        "low_alpha_ratio:0.70"
+      ],
+      "title_en": "The Xie Sui edition uses the character chi (##), “to hold or grasp.” The Siku quanshu edi-"
+    },
+    {
+      "n": 159,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2570,
-      "new_en_len": 2570,
       "title_en": "Guzang refers to the internal organs of the bull."
     },
     {
       "n": 160,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 4747,
-      "new_en_len": 4747,
       "title_en": "Qian Miao (# fH) translates as Bamboo Grove Miao."
     },
     {
       "n": 161,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 4115,
-      "new_en_len": 4115,
       "title_en": "The Siku quanshu edition reads “shave their heads.”"
     },
     {
       "n": 162,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Yuandan and Other Groups of Fanmin Governed by Dimu Qieling, Local"
     },
     {
       "n": 163,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Battalion Commander of Yongchang County"
     },
     {
       "n": 164,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Donggou and Other Groups of Fanmin Governed by Qi Xianbang, Local"
     },
     {
-      "n": 166,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "n": 165,
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix"
+      ],
+      "title_en": "The Siku quanshu edition says “they like to fight.”"
+    },
+    {
+      "n": 166,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2696,
-      "new_en_len": 2696,
       "title_en": "“Yong” is an ancient term for Nanning Prefecture, which was in Guangxi."
     },
     {
       "n": 167,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 20352,
-      "new_en_len": 20352,
       "title_en": "The Xie Sui edition does not specify gender. The Siku quanshu edition stipulates that this"
     },
     {
       "n": 168,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Tumin Governed by Wang Yukun, Local Assistant Commander of Xining County"
     },
     {
       "n": 169,
-      "status_en": "estratto",
-      "status_zh": "verificato",
+      "status_en": "da_controllare",
       "reasons_en": [
+        "page_number_prefix",
+        "anomalous_length",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 13481,
-      "new_en_len": 13481,
       "title_en": "The heading in the Siku quanshu edition reads “Luoluo,’ rather than “Hei Luoluo.”"
     },
     {
       "n": 170,
       "status_en": "estratto",
-      "status_zh": "verificato",
       "reasons_en": [
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 2300,
-      "new_en_len": 2300,
       "title_en": "Yinwu is a designation from the traditional Chinese calendar, which is organized around"
     },
     {
       "n": 171,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Daziwan Fanmin and Other Groups Governed by Qi Zaiji, Local Vice"
     },
     {
       "n": 172,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Commander of Nianbai County"
+    },
+    {
+      "n": 173,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "low_alpha_ratio:0.56",
+        "garbled_tail:0.49alpha"
+      ],
+      "title_en": "Nanbei Liangshan Fanmin of Nianbai"
     },
     {
       "n": 174,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin Governed by the Subprefectural Magistrate of Baiyangrong"
     },
     {
       "n": 175,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Xingma Fanmin and Other Groups Governed by Nahuabuzang,"
     },
     {
       "n": 176,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "the Local Battalion Commander of Datong Commandery"
     },
     {
       "n": 177,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Guidesuo Fanmin"
     },
     {
       "n": 178,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Heifan Governed by the Fan Leader of Suzhou, Wen Bu"
     },
     {
       "n": 179,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Huangfan Governed by the Fan Leader of Gaotai County,"
+    },
+    {
+      "n": 180,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix",
+        "low_alpha_ratio:0.49",
+        "garbled_tail:0.38alpha"
+      ],
+      "title_en": "Huangfan governed by Zha Shidun 362,"
+    },
+    {
+      "n": 181,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "low_alpha_ratio:0.49",
+        "anomalous_length",
+        "garbled_tail:0.39alpha"
+      ],
+      "title_en": "governed by Sa’erba, Fan Leader of Gaotai"
+    },
+    {
+      "n": 182,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "page_number_prefix",
+        "low_alpha_ratio:0.50",
+        "garbled_tail:0.52alpha"
+      ],
+      "title_en": "Wenxian Fanmin 366, 367"
     },
     {
       "n": 183,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Wenxian Fanmin 367 Sichuan Province"
     },
     {
       "n": 184,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin from Xiba, Baozi Temple, and Other Places Governed by the Central Brigade (ying) of Songpan Defense Command (zhen)"
     },
     {
       "n": 185,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Qibu and Emeixi Fanmin Governed by the Central Brigade of Songpan"
     },
     {
       "n": 186,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Defense Command Dongba and Asidong Fanmin Governed by the Left Brigade"
     },
     {
       "n": 187,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Songpan"
     },
     {
       "n": 188,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin from Beiba, Yuanba, Niba and Other Stockades Governed by the Right Brigade of Songpan"
     },
     {
       "n": 189,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin under the Pacification Office of Wasi Governed by Weimao's"
     },
     {
       "n": 190,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Assistant"
     },
     {
       "n": 191,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin of Every Stockade in Zagu Governed by Weimao's"
     },
     {
       "n": 192,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Assistant"
     },
     {
       "n": 193,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Ernada Fanmin"
     },
     {
       "n": 194,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luoluo of Xulang and Other Places Governed by Huaiyuan Battalion under the Jurisdiction of Jianchang Defense Command"
     },
     {
       "n": 195,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Helu Yiren of the Local Battalion Commander of the Center Subsection Governed by Huiyan Battalion"
     },
     {
       "n": 196,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Baiyi of Tong’an and Other Places Governed by Huichuan Brigade"
     },
     {
       "n": 197,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Boren of Lixi and Other Places Governed by Huichuan Brigade"
     },
     {
       "n": 198,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin of Xiangbi, Gaoshan, and Other Places Governed"
     },
     {
       "n": 199,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "by Long'an Brigade under the Jurisdiction of Songpan"
     },
     {
       "n": 200,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Defense Command Baimalu Fanmin Governed by Long'an Battalion"
     },
     {
       "n": 201,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Qingpian and Baicao Fanmin from Shiquan County"
     },
     {
       "n": 202,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin of Hanpan, Qiming, and Other Places under the Jurisdiction of Songpan Defense Command, Governed by Zhangla Brigade"
     },
     {
       "n": 203,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin of Kouwai Jia'ao, Que'ge, and Other Places Governed by Zhangla Brigade"
     },
     {
       "n": 204,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Kouwai San'guoluoke Fanmin Governed by Zhangla Brigade"
     },
     {
       "n": 205,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Kouwai San'a'shu Fanmin from Outside the Great Wall Governed by Zhangla Brigade"
     },
     {
       "n": 206,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Heishui and Songping Fanmin of Notable and Lesser Families"
     },
     {
       "n": 207,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Governed by Die'xi Battalion under the Jurisdiction of Songpan"
     },
     {
       "n": 208,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Defense Command Shangjiu Pass Fanmin Governed by Pingfan Brigade under the Jurisdiction of Songpan Defense Command Xialiuguan Fanmin Governed by Pingfan Brigade"
     },
     {
       "n": 209,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Fanmin from Each Stockade in Yangdong Governed by Nanping Brigade"
     },
     {
       "n": 210,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "under the Jurisdiction of Songpan Defense Command 4u"
     },
     {
       "n": 211,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luoluo of A'du and Shama Governed by Jianchang Central Brigade"
     },
     {
       "n": 212,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luoluo of Jisitian and Other Places Governed by the Central Left Brigade"
+    },
+    {
+      "n": 213,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "low_alpha_ratio:0.59",
+        "garbled_tail:0.55alpha"
+      ],
+      "title_en": "Brigade of Jianchang 420, 421"
     },
     {
       "n": 214,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luoluo of A'shi, Shenzha, and Other Places Governed by the Central-Right Commandery of Jianchang"
     },
     {
       "n": 215,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Miaoren of Pisha and Other Places Governed by Huichuan Yongning"
     },
     {
       "n": 216,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Brigade under the Jurisdiction of Jianchang Defense Command Xifan from Suzhou, Bailu, and Other Places Governed by the Right"
     },
     {
       "n": 217,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Brigade of Jianchang"
     },
     {
       "n": 218,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Tufan of Jiuzhimen and Daijiewei Governed by Yuexi and Other Brigades under the Jurisdiction of Jianchang Garrison"
     },
     {
       "n": 219,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Xifan and Luoluo of Qiongbu and Nuandai and Others Governed by Yuexi and Other Battalions"
     },
     {
       "n": 220,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Moxie of Guabie, Mala, and Other Places Governed by Huiyan"
     },
     {
       "n": 221,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "and Other Brigades under the Jurisdiction of Jianchang"
     },
     {
       "n": 222,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Defense Command Luoluo of the Local Battalion Commander of the Right Subsection Governed by Huiyan Brigade"
     },
     {
       "n": 223,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luoluo of Xulang and Other Places Governed by Huaiyuan Battalion"
     },
     {
       "n": 224,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "under the Jurisdiction of Jianchang Defense Command Helu Yiren of the Local Battalion Commander of the Center Subsection Governed by Huiyan Battalion"
     },
     {
       "n": 225,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Baiyi of Tong'an and Other Places Governed by Huichuan Brigade"
     },
     {
       "n": 226,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Boren of Lixi and Other Places Governed by Huichuan Brigade"
     },
     {
       "n": 227,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Baiyi of Miyi, Pulongsi, and Other Places Governed by Huichuan Brigade"
     },
     {
       "n": 228,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Jiuxing Miaomin under the Jurisdiction of Yongning's Assistant"
     },
     {
       "n": 229,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Right Brigade"
     },
     {
       "n": 230,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Leibo Huanglang Yiren Governed by Pu'an and Other Brigades"
+    },
+    {
+      "n": 231,
+      "status_en": "da_controllare",
+      "reasons_en": [
+        "low_alpha_ratio:0.35",
+        "garbled_tail:0.45alpha"
+      ],
+      "title_en": "Manyi Yiren governed by Mabian"
     },
     {
       "n": 232,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Shenbian Fan Women Governed by the Assistant Left Brigade"
     },
     {
       "n": 233,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Taining"
     },
     {
       "n": 234,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Lengbian Fanmin Governed by the Assistant Left Brigade"
     },
     {
       "n": 235,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Taining"
     },
     {
       "n": 236,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Datian Xifanmin Governed by the Assistant Right Brigade"
     },
     {
       "n": 237,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "of Taining"
     },
     {
       "n": 238,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Datian Luoluo Governed by the Assistant Right Brigade of Taining Songping Yiren Governed by the Assistant Regional Commander of the Right Brigade of Taining Muping Fanmin Governed by Liya Battalion under the Jurisdiction of the Assistant of Taining Mingzheng Fanmin Governed by Fuhe Brigade under the Jurisdiction of the Assistant of Taining De'ergete Fanmin Governed by Fuhe Brigade"
     },
     {
       "n": 239,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Litang Fanmin under the Jurisdiction of the Assistant of Taining Batang Fanmin under the Jurisdiction of the Assistant of Taining Gebushiza Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 240,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Chuosijia Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 241,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Huo'erzhanggu Fanmin and Those of Other Places under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 242,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Nagun Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 243,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Chunke Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 244,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Naduo Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 245,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Shangzhandui and Xiazhandui Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 246,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Washuyuke Fanmin and Those of Other Places under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 247,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Zali Fanmin under the Jurisdiction of Fuhe Brigade"
     },
     {
       "n": 248,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Guzong Fan of Heqing and Other Prefectures"
     },
     {
       "n": 249,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Xifan of Yongbei and Other Prefectures"
     },
     {
       "n": 250,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Echang Man of Dali and Other Prefectures"
     },
     {
       "n": 251,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Hai Luoluo of Qujing Prefecture"
     },
     {
       "n": 252,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "A'zhe Luoluo of Guangxi Prefecture"
     },
     {
       "n": 253,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Luwu Luoluo of Qujing Prefecture"
     },
     {
       "n": 254,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Maicha Man of Wuding Prefecture"
     },
     {
       "n": 255,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Mangqie Man of Yao'an Prefecture"
     },
     {
       "n": 256,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Limi Man of Shunning Prefecture"
     },
     {
       "n": 257,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Pucha Man of Kaihua Prefecture"
     },
     {
       "n": 258,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Piaoren of the Southwestern Border of Yongchang Prefecture"
     },
     {
       "n": 259,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Puren from Shunning and Other Prefectures"
     },
     {
       "n": 260,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "unresolved_anchor_not_found"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
       "title_en": "Hua Miao of Guiyang, Dading, and Other Places"
     },
     {
       "n": 261,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Qiuren from Heqing and Other Prefectures"
+      "title_en": "Hong Miao under the Jurisdiction of Tongren Prefecture"
     },
     {
       "n": 262,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Luowu Man from Wuding and Other Prefectures"
+      "title_en": "Hei Miao of Liping, Guzhou, and Other Places"
     },
     {
       "n": 263,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Tuliao from Lin'an and Other Prefectures"
+      "title_en": "Bai Miao of Guiding, Longli, and Other Places"
     },
     {
       "n": 264,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Woni Man from Yuanjiang and Other Prefectures"
+      "title_en": "Qing Miao of Xiuwen, Zhenning, and Other Places"
     },
     {
       "n": 265,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Kucong Man from Lin'an and Other Prefectures"
+      "title_en": "Dong Miao of Guizhu, Longli, and Other Places"
     },
     {
       "n": 266,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Pula Man from Lin'an and Other Prefectures"
+      "title_en": "Xi Miao of Pingyue, Qingping, and Other Places"
     },
     {
       "n": 267,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Sami Man from Yunnan and Other Prefectures"
+      "title_en": "Nong Miao of Yongfeng Department and Other Places"
     },
     {
       "n": 268,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Miaoren from Qujing and Other Prefectures"
+      "title_en": "Yao Miao of Pingyue, Huangping, and Other Places"
     },
     {
       "n": 269,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Manren of Pu'er and Other Prefectures"
+      "title_en": "Caijia Miao of Guizhu, Xiuwen, and Other Places"
     },
     {
       "n": 270,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Lisu Man of Yao'an and Other Prefectures"
+      "title_en": "Songjia Miao under the Jurisdiction of Guiyang Prefecture"
     },
     {
       "n": 271,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Mocha Man of Wuding and Other Prefectures"
+      "title_en": "Jiugu Miao of Qingping County"
     },
     {
       "n": 272,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Chesu Man of Chuxiong and Other Prefectures"
+      "title_en": "Longjia Miao of Guangshun, Dading, and Other Places"
     },
     {
       "n": 273,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Muji Man of Lin'an and Other Prefectures"
+      "title_en": "Madeng Longjia Miao of Puding, Yongning, and Other Places"
     },
     {
       "n": 274,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Moxie Man of Lijiang and Other Prefectures"
+      "title_en": "Pingfa Miao of Guiding County"
     },
     {
       "n": 275,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Guzong Fan of Heqing and Other Prefectures"
+      "title_en": "Bulong Miao of Guiyang, Anshun, and Other Places"
     },
     {
       "n": 276,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Xifan of Yongbei and Other Prefectures"
+      "title_en": "Zhongjia Miao of Guiyang, Anshun, and Other Places"
     },
     {
       "n": 277,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Echang Man of Dali and Other Prefectures"
+      "title_en": "Gulin Miao of Dingfan Department"
     },
     {
       "n": 278,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Hai Luoluo of Qujing Prefecture"
+      "title_en": "Luohan Miao of Liping Prefecture"
     },
     {
       "n": 279,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "A'zhe Luoluo of Guangxi Prefecture"
+      "title_en": "Zijiang Miao of Duyun, Pingyue, and Other Places"
     },
     {
       "n": 280,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Luwu Luoluo of Qujing Prefecture"
+      "title_en": "Yangbao Miao of Zunyi, Longquan, and Other Places"
     },
     {
       "n": 281,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Maicha Man of Wuding Prefecture"
+      "title_en": "Yangguang Miao of Duyun, Liping, and Other Places"
     },
     {
       "n": 282,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Mangqie Man of Yao'an Prefecture"
+      "title_en": "Kemeng Guyang Miao of Guangshun Department"
     },
     {
       "n": 283,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Limi Man of Shunning Prefecture"
+      "title_en": "Luoluo of Weining Department in Dading Prefecture"
     },
     {
       "n": 284,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Pucha Man of Kaihua Prefecture"
+      "title_en": "Hei Luoluo of Weining Department in Dading Prefecture"
     },
     {
       "n": 285,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Piaoren of the Southwestern Border of Yongchang Prefecture"
+      "title_en": "Bai Luoluo of Dading, Anshun, and Other Places"
     },
     {
       "n": 286,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Hua Miao of Guiyang, Dading, and Other Places"
+      "title_en": "Gelao of Guizhou and Other Places"
     },
     {
       "n": 287,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Hong Miao under the Jurisdiction of Tongren Prefecture"
+      "title_en": "Shui Gelao of Yuqing, Shibing, and Other Places"
     },
     {
       "n": 288,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Hei Miao of Liping, Guzhou, and Other Places"
+      "title_en": "Jianfa Gelao of Guiding County"
     },
     {
       "n": 289,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Bai Miao of Guiding, Longli, and Other Places"
+      "title_en": "Daya Gelao of Pingyue, Qianxi, and Other Places"
     },
     {
       "n": 290,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Qing Miao of Xiuwen, Zhenning, and Other Places"
+      "title_en": "Pipao Gelao of Pingyuan Department"
     },
     {
       "n": 291,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Dong Miao of Guizhu, Longli, and Other Places"
+      "title_en": "Guoquan Gelao of Pingyuan Department"
     },
     {
       "n": 292,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Xi Miao of Pingyue, Qingping, and Other Places"
+      "title_en": "Gedou of Zhenyuan, Shibing, and Other Places"
     },
     {
       "n": 293,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Nong Miao of Yongfeng Department and Other Places"
+      "title_en": "Mulao of Guiding, Qianxi, and Other Places"
     },
     {
       "n": 294,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Yao Miao of Pingyue, Huangping, and Other Places"
+      "title_en": "Shui, Yang, Ling, Dong, Yao, and Tong of Libo County"
     },
     {
       "n": 295,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Caijia Miao of Guizhu, Xiuwen, and Other Places"
+      "title_en": "Bafan of Dingfan Department"
     },
     {
       "n": 296,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Songjia Miao under the Jurisdiction of Guiyang Prefecture"
+      "title_en": "Liu Ezi under the Jurisdiction of Dading Prefecture"
     },
     {
       "n": 297,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Jiugu Miao of Qingping County"
+      "title_en": "Boren under the Jurisdiction of Pu'an Department"
     },
     {
       "n": 298,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Longjia Miao of Guangshun, Dading, and Other Places"
+      "title_en": "Dongren under Each Jurisdiction of Xiayou"
     },
     {
       "n": 299,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Madeng Longjia Miao of Puding, Yongning, and Other Places"
+      "title_en": "Yaoren of Guiding County"
     },
     {
       "n": 300,
       "status_en": "mancante",
-      "status_zh": "verificato",
       "reasons_en": [
         "missing_body"
       ],
-      "reasons_zh": [],
-      "changed": false,
-      "old_en_len": 0,
-      "new_en_len": 0,
-      "title_en": "Pingfa Miao of Guiding County"
+      "title_en": "Turen of Guangshun, Guizhu, and Other Places"
     },
     {
       "n": 301,
       "status_en": "da_controllare",
-      "status_zh": "verificato",
       "reasons_en": [
         "kept_previous_needs_review",
         "hyphen_breaks_remaining"
       ],
-      "reasons_zh": [],
-      "changed": true,
-      "old_en_len": 648,
-      "new_en_len": 648,
       "title_en": "Manren of Guiding, Duyun, and Other Places"
     }
   ],
   "flagged_zh": [
     {
       "n": 50,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 620,
-      "new_en_len": 620,
-      "title_en": "Kazakh Common People®"
+      "title_zh": "哈薩克民人"
     },
     {
       "n": 52,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 72,
-      "new_en_len": 72,
-      "title_en": "Kyrgyz (Bulute) Common People"
+      "title_zh": "布魯特民人"
     },
     {
       "n": 54,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 407,
-      "new_en_len": 407,
-      "title_en": "Hui Common People of Ush (Wushi), Kucha, Aksu, and"
+      "title_zh": "烏什。庫車。阿克蘇等處回人"
     },
     {
       "n": 56,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 263,
-      "new_en_len": 263,
-      "title_en": "Hui Common People of Badashan"
+      "title_zh": "拔達山回民"
     },
     {
       "n": 58,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 435,
-      "new_en_len": 435,
-      "title_en": "Hui Common People of Andijan (Anjiyan)"
+      "title_zh": "安集延回民"
     },
     {
       "n": 67,
-      "status_en": "estratto",
       "status_zh": "mancante",
-      "reasons_en": [
-        "hyphen_breaks_remaining"
-      ],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": false,
-      "old_en_len": 1341,
-      "new_en_len": 1341,
-      "title_en": "Torghud Zaisang"
+      "title_zh": "土爾扈特宰桑"
     },
     {
       "n": 68,
-      "status_en": "verificato",
       "status_zh": "mancante",
-      "reasons_en": [],
       "reasons_zh": [
         "empty_body_title_only_in_source"
       ],
-      "changed": true,
-      "old_en_len": 0,
-      "new_en_len": 1178,
-      "title_en": "Torghud Commoners"
+      "title_zh": "土爾扈特民人"
     }
   ],
   "notes": [
-    "Mechanical normalizations only: whitespace, end-of-line hyphen rejoin, Brill header/footer/download-line removal, gibberish-tail trim when detected.",
-    "No LLM text generation/correction/completion used for EN/ZH content.",
-    "NPM catalog not re-downloaded (HTTP 403 on 2026-12-21); local page_*.txt used as canonical NPM source copy.",
-    "Known bad/misaligned EN entries (wrong title/body, TOC-leakage, index-leakage) were re-anchored by title+number search in Brill djvu txt; unresolved ones left missing and flagged.",
-    "EN bodies for many entries remain from previous XML extraction pass (Brill source) and are flagged da_controllare where noisy/oversized; no new text invented."
+    "2026-12-22 audit pass (punti 1-4): EN statuses reclassified by automatic rules (watermark/header, page-number prefix, OCR noise/alpha ratio, near-duplicate prefix, garbled tail, anomalous length). No text generation/correction.",
+    "260-301 EN titles realigned to Brill 2022 TOC (source-verified front matter) to fix Guizhou-section title shift; EN bodies remain missing where not recovered.",
+    "Inventory label corrected to 中畫000046–000049 in README/build/DATA-LICENSE (PROVENANCE already used 中畫).",
+    "ZH rare CJK/Extension-B chars and literal □ kept as in source; site flags them per entry and adds CJK-Ext font fallbacks.",
+    "No images changed."
   ]
 }
