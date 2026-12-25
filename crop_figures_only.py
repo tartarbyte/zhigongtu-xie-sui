@@ -4,9 +4,9 @@
 Source: data/npm/entries/{global_n:03d}_{scroll}_{n:02d}.jpg (caption + figure)
 Output: img_figures/{global_n:03d}.jpg (figure only, without caption text)
 
-The entry image is a composite: [figure] + [caption text overlay]
-Figure occupies the LEFT side, caption text is overlaid on the right.
-This script crops just the figure region.
+The entry image is a composite: [figure painting] + [Manchu/Chinese caption text overlay]
+Figure occupies the LEFT side up to where caption text begins.
+This crops just the figure region by using caption_x0_qpx relative to pano_x0_qpx.
 """
 import json
 import os
@@ -26,18 +26,20 @@ for line in open(os.path.join(NPM, 'corpus.jsonl'), encoding='utf-8'):
 
 def main():
     count = 0
+    fixed = 0
     for gn in sorted(corpus.keys()):
         entry = corpus[gn]
         if 'image_manifest' not in entry:
             continue
         m = entry['image_manifest']
         
-        caption_x0_qpx = m.get('caption_x0_qpx')
-        caption_x1_qpx = m.get('caption_x1_qpx')
+        pano_x0_qpx = m.get('pano_x0_qpx')
+        cap_x0_qpx = m.get('caption_x0_qpx')
         pano_w_qpx = m.get('pano_w_qpx')
         width_px = m.get('width_px')
+        height_px = m.get('height_px')
         
-        if caption_x0_qpx is None or width_px is None or pano_w_qpx is None:
+        if pano_x0_qpx is None or cap_x0_qpx is None or width_px is None or height_px is None:
             print(f'Entry #{gn}: missing coords')
             continue
         
@@ -52,18 +54,17 @@ def main():
         img = Image.open(src)
         W, H = img.size
         
-        # Calculate figure right boundary
-        # caption_x0_qpx is the x-position where caption starts in qpx coords
-        # Scale to pixels: caption_x0_px = caption_x0_qpx * (width_px / pano_w_qpx)
-        caption_x0_px = int(caption_x0_qpx * width_px / pano_w_qpx)
+        # Scale factor from quarter-res pano coords to pixels
+        scale = width_px / pano_w_qpx  # pano_w_qpx = pano_x1 - pano_x0
         
-        # If caption_x0 is 0 or very small, it means caption is at very left
-        # In that case, use a default ratio (figure is maybe 70% of width)
+        # Caption start within entry image (entry starts at pano_x0_qpx)
+        caption_x0_px = int((cap_x0_qpx - pano_x0_qpx) * scale)
+        
+        # Safety bounds
         if caption_x0_px <= 0:
-            caption_x0_px = W // 2
-        
-        # Ensure figure width is at least 100px and less than image width
-        caption_x0_px = max(100, min(caption_x0_px, W - 100))
+            caption_x0_px = W // 2  # fallback: half width
+        if caption_x0_px >= W:
+            caption_x0_px = W - 1   # can't crop beyond edge
         
         cropped = img.crop((0, 0, caption_x0_px, H))
         out_name = f"{gn:03d}.jpg"
@@ -72,7 +73,7 @@ def main():
         count += 1
         
         if gn % 50 == 0 or gn in (1, 301):
-            print(f'Entry #{gn}: {W}x{H} -> {caption_x0_px}x{H} (caption starts at qpx {caption_x0_qpx})')
+            print(f'Entry #{gn}: {W}x{H} -> {caption_x0_px}x{H} (caption starts at px {caption_x0_px}, qpx {cap_x0_qpx} vs pano start {pano_x0_qpx})')
     
     print(f'\nTotal figure-only images: {count}')
 
