@@ -75,7 +75,8 @@ def build():
 
     slim=[]
     for r in rows:
-        src = BASE / r['image']
+        fig_src = BASE / 'data' / 'npm' / 'img_figures' / f"{r['global_n']:03d}.jpg"
+        src = fig_src if fig_src.exists() else BASE / r['image']
         dst_name = f"{r['global_n']:03d}.jpg"
         shutil.copy2(src, OUT/'img'/dst_name)
         zh_flags = zh_char_flags((r.get('title_zh','') or '') + '\n' + (r.get('text_zh','') or ''))

@@ -2,6 +2,7 @@
 data/npm/dl/
 data/npm/sheets/
 data/npm/pano_*.jpg
+data/npm/img_figures/
 checks/
 logs/
 __pycache__/
